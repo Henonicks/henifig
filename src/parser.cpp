@@ -96,6 +96,10 @@ henifig::parse_report henifig::config_t::remove_comments() {
 	size_t i{};
 
 	while (std::getline(content, line)) {
+		const size_t CR_pos = line.rfind('\r');
+		if (CR_pos != std::string::npos) {
+			line.erase(CR_pos);
+		}
 		line = ' ' + line + ' ';
 		++line_num;
 		const size_t first_index = line.find_first_not_of(' ');
