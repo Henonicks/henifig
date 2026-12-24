@@ -89,7 +89,7 @@ int main(const int argc, const char** argv) {
 					return false;
 				}
 				const henifig::value_map& map = arr[0];
-				if (map.size() != 3) {
+				if (map.size() != 4) {
 					return false;
 				}
 				if (map.at("1") != true || map.at("2").isndef()) {
@@ -100,6 +100,9 @@ int main(const int argc, const char** argv) {
 					return false;
 				}
 				if (arr2[0] != 1 || arr2[1] != false) {
+					return false;
+				}
+				if (map.at("active") != true) {
 					return false;
 				}
 				if (arr[1] != -.1 || arr[2] != 'u' || arr[3] != false) {
