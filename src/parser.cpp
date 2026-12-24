@@ -536,7 +536,7 @@ henifig::parse_report henifig::config_t::lex() {
 				}
 				else if (line[i] == '[' || line[i] == ']' || line[i] == '{' || line[i] == '}') {
 					if (line[i] == '[' || line[i] == '{') {
-						if ((piped || afterpipe) && hanging_arr.empty() && hanging_map.empty()) {
+						if ((piped || afterpipe) && hanging_arr.empty() && hanging_map.empty() && !hanging_escape && !hanging_quote && !hanging_apostrophe) {
 							if (line[i] == '[') {
 								error_code = UNEXPECTED_ARR;
 							}
