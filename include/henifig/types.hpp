@@ -294,5 +294,6 @@ namespace henifig {
 		const value_map& get_map(const size_t& index) const;
 		std::string to_json(const size_t& spaces = 4);
 		operator value_map() const;
+		std::string get_content() const;
 	};
 }

@@ -98,3 +98,7 @@ henifig::config_t::operator value_map() const {
 	}
 	return res;
 }
+
+std::string henifig::config_t::get_content() const {
+	return this->content.str();
+}
