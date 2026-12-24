@@ -668,7 +668,7 @@ henifig::parse_report henifig::config_t::lex() {
 					value += ',';
 				}
 				else if (line[i] == 't') {
-					if (i <= line.size() - 4 - 1 && line.find("true", i) != std::string::npos) {
+					if (i <= line.size() - 4 - 1 && line.find("true", i) == i) {
 						value += "true";
 						if (hanging_apostrophe) {
 							value_str += "true";
