@@ -39,7 +39,7 @@ int main(const int argc, const char** argv) {
 		},
 		[&cfg]() -> bool {
 			try {
-				return cfg["hello"] == "Hello, World!";
+				return cfg["hello"] == "{Hello}, World!";
 			}
 			catch (const std::exception& e) {
 				std::cout << e.what() << '\n';

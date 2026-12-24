@@ -1,6 +1,6 @@
 {
     "decl" : null,
-    "hello" : "Hello, World!",
+    "hello" : "{Hello}, World!",
     "h" : "h",
     "number" : -1111.100000,
     "true" : true,
